@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>سياسة الخصوصية - زحزح الحروف</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:       #111015;
+      --surface:  #1B1920;
+      --card:     #22202A;
+      --gold:     #D4A95C;
+      --cream:    #F2EBDF;
+      --muted:    #A59B8A;
+      --body:     #C8C2B8;
+      --border:   #2A2730;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--body);
+      font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.8;
+      padding: 0 16px 80px;
+    }
+
+    .wrapper {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 56px 0 40px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 44px;
+    }
+
+    .logo-grid {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      width: 62px;
+      margin-bottom: 28px;
+    }
+
+    .tile {
+      width: 18px;
+      height: 18px;
+      border-radius: 4px;
+      background: var(--cream);
+    }
+    .tile.gold  { background: var(--gold); }
+    .tile.blank { background: var(--surface); }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 300;
+      letter-spacing: 2px;
+      color: var(--cream);
+    }
+
+    .tagline {
+      margin-top: 6px;
+      font-size: 12px;
+      letter-spacing: 2px;
+      color: var(--muted);
+    }
+
+    .accent-bar {
+      width: 40px;
+      height: 1.5px;
+      background: var(--gold);
+      margin: 14px 0 0;
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      letter-spacing: 0.5px;
+      margin-bottom: 44px;
+    }
+
+    section { margin-bottom: 40px; }
+
+    h2 {
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    p {
+      color: var(--body);
+      margin-bottom: 12px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      padding-right: 0;
+      margin-bottom: 12px;
+    }
+
+    ul li {
+      padding: 6px 18px 6px 0;
+      position: relative;
+      color: var(--body);
+      border-bottom: 1px solid var(--border);
+    }
+
+    ul li:last-child { border-bottom: none; }
+
+    ul li::before {
+      content: "‹";
+      position: absolute;
+      right: 0;
+      color: var(--gold);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+
+    .card-label {
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .card-title {
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--cream);
+      margin-bottom: 8px;
+    }
+
+    .card p { font-size: 14px; }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .tag {
+      font-size: 11px;
+      letter-spacing: 1px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 4px 12px;
+      color: var(--muted);
+    }
+
+    .tag.green {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .highlight {
+      border-right: 2px solid var(--gold);
+      padding: 14px 18px;
+      background: var(--surface);
+      border-radius: 10px 0 0 10px;
+      margin-bottom: 16px;
+    }
+
+    .highlight p { font-size: 14px; margin: 0; }
+
+    a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: 0.5px;
+    }
+
+    @media (max-width: 480px) {
+      h1 { font-size: 26px; }
+    }
+  </style>
+</head>
+<body>
+<div class="wrapper">
+
+  <header>
+    <div class="logo-grid">
+      <div class="tile"></div><div class="tile"></div><div class="tile gold"></div>
+      <div class="tile"></div><div class="tile"></div><div class="tile blank"></div>
+      <div class="tile"></div><div class="tile"></div><div class="tile"></div>
+    </div>
+    <h1>زحزح الحروف</h1>
+    <p class="tagline">لعبة حروف</p>
+    <div class="accent-bar"></div>
+  </header>
+
+  <p class="meta">سياسة الخصوصية &nbsp;·&nbsp; تاريخ السريان: 17 مارس 2026</p>
+
+  <section>
+    <h2>نظرة عامة</h2>
+    <div class="highlight">
+      <p>"زحزح الحروف" هي لعبة ألغاز حروف فردية. <strong>لا تتطلب</strong> إنشاء حساب، ولا تجمع اسمك أو بريدك الإلكتروني أو موقعك أو أي معلومات تعريفية شخصية، ولا تشارك بيانات اللعب مع أي طرف ثالث — باستثناء حزمة إعلانات Google AdMob الموضحة أدناه.</p>
+    </div>
+    <p>توضح هذه السياسة بالضبط ما هي البيانات التي يتم جمعها، ومن يجمعها، ولماذا.</p>
+  </section>
+
+  <section>
+    <h2>البيانات التي نجمعها</h2>
+
+    <div class="card">
+      <div class="card-label">يتم جمعها بواسطتنا</div>
+      <div class="card-title">تقدم اللعبة (مخزن محلياً على جهازك)</div>
+      <p>يحفظ التطبيق تقدمك في الألغاز — المراحل المكتملة والنجوم المكتسبة والمرحلة الحالية — على جهازك باستخدام Android DataStore. هذه البيانات لا تغادر جهازك أبداً ولا تُرسل إلى أي خادم.</p>
+      <div class="tags">
+        <span class="tag green">على الجهاز فقط</span>
+        <span class="tag green">لا تُرسل أبداً</span>
+        <span class="tag green">بدون حساب</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-label">يتم جمعها بواسطة Google (طرف ثالث)</div>
+      <div class="card-title">بيانات الإعلانات عبر Google AdMob</div>
+      <p>يعرض التطبيق إعلانات مقدمة من Google AdMob. قد تجمع Google بيانات معينة من جهازك لتقديم إعلانات مخصصة أو سياقية، بما في ذلك:</p>
+      <ul>
+        <li>معرّف الإعلان (Android Ad ID) — معرّف جهاز قابل لإعادة التعيين</li>
+        <li>الموقع التقريبي المستمد من عنوان IP (البلد/المنطقة)</li>
+        <li>معلومات الجهاز (الطراز، إصدار النظام، حجم الشاشة، اللغة)</li>
+        <li>بيانات التفاعل مع الإعلانات (مرات الظهور، النقرات)</li>
+        <li>إشارات استخدام التطبيق المستخدمة لاستهداف الإعلانات</li>
+      </ul>
+      <p>تتم معالجة هذه البيانات بواسطة Google LLC وفقاً لسياسة خصوصية Google. نحن لا نستلم أو نخزن هذه البيانات.</p>
+      <div class="tags">
+        <span class="tag">تجمعها Google</span>
+        <span class="tag">لا نخزنها</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>ما لا نجمعه</h2>
+    <ul>
+      <li>الاسم أو البريد الإلكتروني أو أي معلومات اتصال</li>
+      <li>بيانات الموقع الدقيق (GPS)</li>
+      <li>الوصول إلى الكاميرا أو الميكروفون</li>
+      <li>جهات الاتصال أو التقويم أو الملفات</li>
+      <li>بيانات اعتماد الحساب أو معلومات الدفع</li>
+      <li>أي بيانات من الأطفال دون سن 13 (انظر خصوصية الأطفال أدناه)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>أذونات التطبيق</h2>
+    <p>يطلب التطبيق إذناً واحداً فقط:</p>
+    <div class="card">
+      <div class="card-label">إذن</div>
+      <div class="card-title">الاتصال بالإنترنت (INTERNET)</div>
+      <p>مطلوب فقط لتحميل وعرض الإعلانات عبر Google AdMob. لا يستخدم التطبيق هذا الإذن لنقل بيانات اللعب أو أي معلومات شخصية.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>الإعلانات</h2>
+    <p>يستخدم التطبيق ثلاثة أنواع من الإعلانات مقدمة من Google AdMob:</p>
+    <ul>
+      <li><strong>إعلانات البانر</strong> — تُعرض أسفل الشاشة الرئيسية</li>
+      <li><strong>الإعلانات البينية</strong> — تظهر أحياناً بين المراحل، في نقاط انتقال طبيعية (مرة كل 90 ثانية على الأقل، وبعد إكمال مرحلتين)</li>
+      <li><strong>إعلانات المكافأة</strong> — تظهر طوعياً عندما تختار مشاهدة إعلان مقابل تلميح داخل اللعبة. يمكنك دائماً الرفض</li>
+    </ul>
+    <p>يمكنك إلغاء الاشتراك في الإعلانات المخصصة في أي وقت من خلال إعدادات جهازك: <strong>الإعدادات › Google › الإعلانات › إلغاء تخصيص الإعلانات</strong>.</p>
+    <p>لمزيد من المعلومات: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a></p>
+  </section>
+
+  <section>
+    <h2>الموافقة (GDPR / CCPA)</h2>
+    <p>يستخدم التطبيق Google User Messaging Platform (UMP) لإدارة الموافقة:</p>
+    <ul>
+      <li><strong>المنطقة الاقتصادية الأوروبية (EEA):</strong> يظهر نموذج موافقة GDPR عند أول استخدام</li>
+      <li><strong>كاليفورنيا:</strong> يُعرض خيار عدم بيع البيانات الشخصية وفقاً لـ CCPA</li>
+      <li><strong>المناطق الأخرى:</strong> قد تُعرض إعلانات غير مخصصة بدون موافقة</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>خدمات الطرف الثالث</h2>
+    <div class="card">
+      <div class="card-label">حزمة SDK من طرف ثالث</div>
+      <div class="card-title">Google AdMob</div>
+      <p>المزود: Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA</p>
+      <p style="margin-top:8px;">سياسة الخصوصية: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></p>
+    </div>
+    <p>لا توجد حزم SDK أخرى أو خدمات تحليلات أو أدوات تقارير أعطال مدمجة في التطبيق.</p>
+  </section>
+
+  <section>
+    <h2>خصوصية الأطفال</h2>
+    <p>التطبيق غير موجه للأطفال دون سن 13 عاماً. لا نجمع معلومات شخصية من الأطفال دون 13 عاماً عمداً. تم تكوين Google AdMob للجمهور العام. إذا كنت تعتقد أن طفلاً دون 13 عاماً قد تعرض لإعلانات مخصصة من خلال هذا التطبيق، يرجى التواصل معنا.</p>
+  </section>
+
+  <section>
+    <h2>الاحتفاظ بالبيانات</h2>
+    <p>البيانات الوحيدة المخزنة بواسطة التطبيق هي تقدم اللعبة المحلي، والذي يبقى على جهازك حتى تقوم بإلغاء تثبيت التطبيق أو مسح بيانات التطبيق. ليس لدينا وصول إلى هذه البيانات ولا يمكننا حذفها نيابةً عنك.</p>
+  </section>
+
+  <section>
+    <h2>حقوقك</h2>
+    <p>بحسب بلد إقامتك، قد يكون لديك حقوق تتعلق ببياناتك الشخصية. نظراً لأننا لا نجمع بيانات شخصية بأنفسنا، فإن معظم هذه الحقوق تنطبق على البيانات التي تحتفظ بها Google:</p>
+    <ul>
+      <li><strong>إلغاء الإعلانات المخصصة</strong> — عبر الإعدادات › Google › الإعلانات</li>
+      <li><strong>إعادة تعيين معرّف الإعلان</strong> — عبر الإعدادات › Google › الإعلانات</li>
+      <li><strong>حذف بيانات اللعبة المحلية</strong> — عبر الإعدادات › التطبيقات › زحزح الحروف › مسح البيانات</li>
+      <li><strong>طلبات بشأن بيانات Google</strong> — <a href="https://myaccount.google.com" target="_blank" rel="noopener">myaccount.google.com</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>الأمان</h2>
+    <p>نظراً لأن التطبيق يخزن جميع البيانات محلياً ولا ينقل معلومات شخصية إلى أي خادم، فلا توجد بيانات من جانب الخادم معرضة للاختراق. تقدم اللعبة محمي بنموذج أمان Android القياسي لجهازك.</p>
+  </section>
+
+  <section>
+    <h2>التغييرات على هذه السياسة</h2>
+    <p>إذا أجرينا تغييرات جوهرية على سياسة الخصوصية هذه، سنقوم بتحديث تاريخ السريان أعلى هذه الصفحة. نشجعك على مراجعة هذه الصفحة بشكل دوري.</p>
+  </section>
+
+  <section>
+    <h2>تواصل معنا</h2>
+    <p>إذا كان لديك أي أسئلة أو استفسارات حول سياسة الخصوصية هذه، يرجى التواصل معنا:</p>
+    <div class="card">
+      <p><strong style="color:var(--cream)">البريد الإلكتروني:</strong> <a href="mailto:krkabdelmounaim@gmail.com">krkabdelmounaim@gmail.com</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>زحزح الحروف &nbsp;·&nbsp; سياسة الخصوصية &nbsp;·&nbsp; آخر تحديث: 17 مارس 2026</p>
+    <p style="margin-top:6px;">تنطبق هذه السياسة على تطبيق زحزح الحروف لنظام Android.</p>
+  </footer>
+
+</div>
+</body>
+</html>
